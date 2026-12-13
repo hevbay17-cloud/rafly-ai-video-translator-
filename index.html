@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="km">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <title>RAFLY AI VIDEO TRANSLATOR</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">R</div><div><b>RAFLY</b><small>AI VIDEO TRANSLATOR</small></div></div>
+  <span class="status"><i></i> AI WORKSPACE</span>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">VIDEO LANGUAGE STUDIO</div>
+    <h1>Every story,<br><span>understood.</span></h1>
+    <p>បកប្រែសំឡេងក្នុងវីដេអូ និងបង្កើត Subtitle ជាភាសាដែលអ្នកចង់បាន។</p>
+  </section>
+  <section class="workspace">
+    <div class="section-head"><div><small>01 / SOURCE</small><h2>Upload your video</h2></div><span class="pill">MP4 · MOV · WEBM</span></div>
+    <label class="dropzone" id="dropzone" for="video">
+      <input id="video" type="file" accept="video/mp4,video/quicktime,video/webm,.m4v">
+      <div class="upload-icon">↑</div>
+      <strong id="file-title">Choose a video to translate</strong>
+      <span id="file-sub">ចុចទីនេះដើម្បីជ្រើសរើសវីដេអូពីទូរស័ព្ទ ឬកុំព្យូទ័រ</span>
+      <em>Maximum upload size: 500 MB</em>
+    </label>
+    <div class="section-head second"><div><small>02 / LANGUAGE</small><h2>Translation settings</h2></div></div>
+    <div class="settings">
+      <label>Translate into
+        <select id="target">
+          <option value="Khmer">Khmer — ភាសាខ្មែរ</option>
+          <option value="English">English</option>
+          <option value="Thai">Thai — ភាសាថៃ</option>
+          <option value="Chinese">Chinese — 中文</option>
+          <option value="Japanese">Japanese — 日本語</option>
+          <option value="Korean">Korean — 한국어</option>
+          <option value="Vietnamese">Vietnamese</option>
+          <option value="French">French</option>
+          <option value="Spanish">Spanish</option>
+        </select>
+      </label>
+      <div class="output-note"><span>OUTPUT</span><b>Subtitles (.SRT)</b><small>បង្កើតឯកសារ Subtitle ដែលអាចប្រើជាមួយកម្មវិធីកាត់តវីដេអូបាន។</small></div>
+    </div>
+    <button id="start" class="primary" disabled><span>✦</span> Start AI Translation <b>→</b></button>
+    <div id="progress" class="progress hidden"><div class="spinner"></div><div><b>AI is translating your video…</b><small>សូមរង់ចាំ។ វីដេអូវែងអាចចំណាយពេលច្រើន។</small></div></div>
+    <div id="result" class="result hidden"></div>
+    <div id="error" class="error hidden"></div>
+  </section>
+  <div class="footnote"><span>RAFLY AI</span> · Built for stories without language barriers.</div>
+</main>
+<script src="/static/app.js"></script>
+</body></html>
